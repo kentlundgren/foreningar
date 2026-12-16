@@ -2,9 +2,9 @@
 
 Webbapplikationer för Bjerreds Saltsjöbad – en badanläggning i Skåne.
 
-**Live-sida (startsida):** https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/
+- **Live:** [https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/](https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/)
 
-**GitHub-repo (denna mapp):** https://github.com/kentlundgren/foreningar/tree/main/BjerredsSaltsjobad
+Senast uppdaterad: 2026-12-16
 
 ---
 
@@ -27,7 +27,9 @@ BjerredsSaltsjobad/
 │   ├── og_trangsel.py       ← Ritskript för delningsbilden og-trangsel.jpg (Pillow)
 │   ├── og_data.py           ← Ritskript för delningsbilden og-data.jpg (Pillow)
 │   ├── databas.html         ← Arbetsdokument: Firebase-checklista, config, migrationsskript
-│   └── data.md              ← Läsbar referenstabell med all inpasseringsdata (backup)
+│   ├── data.md              ← Läsbar referenstabell med all inpasseringsdata (backup)
+│   └── README.md            ← Beskrivning av statistiksidorna och månadsrutinen
+├── .cursor/skills/bjerred-firebase-sync/  ← Månadsrutinen: SKILL.md och manadssynk.py
 └── medlemmar/               ← Medlemsstatistik och visualisering
     ├── index.html           ← Interaktivt diagram: nyregistreringar och ackumulerad tillväxt
     ├── GitHub.html          ← Guide för Git och GitHub
@@ -73,10 +75,10 @@ Det här är hela poängen med Firebase-backenden: **flera personer på olika en
 
 ### engangsintraden.html – Engångsinträden 2026
 
-- Linjediagram över engångsinträden per månad (jan–maj 2026)
+- Linjediagram över engångsinträden per månad 2026, med antalen lästa live från Firebase
 - Besökarnamn anonymiserade med koder (B001, B002 …)
 - Visar återkommande besökare via valbar tabell
-- Data t.o.m. 27 maj 2026 (248 besök totalt)
+- Detaljdata med koder finns för 1 januari–27 maj 2026 (248 biljetter, 185 unika besökare)
 
 ### [trangsel.html](https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/inpasseringar/trangsel.html) – Trängsel i bastun
 
@@ -95,7 +97,7 @@ Visar på ett lekfullt men korrekt sätt hur fullt det är i bastun före och ef
 - **2025**: Bastun stängd för ombyggnad mitten februari – mitten juli → 0-värden i mars–juni är korrekta
 - **2025**: Nytt system **Wondr** lanserades juli 2025 → ny kategori från jul 2025
 - **2026**: Armband fasades ut 1 februari 2026
-- **2026 maj**: Alla kategorier ifyllda (uppdaterat 2026-06-05)
+- **2026**: Alla kategorier inmatade till och med november (kontrollerat 2026-12-16)
 
 ---
 
@@ -103,24 +105,26 @@ Visar på ett lekfullt men korrekt sätt hur fullt det är i bastun före och ef
 
 Webbapp för att visualisera tillväxten av aktiva medlemmar registrerade i Wondr.
 
-**Live-sida:** https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/medlemmar/
+**Live-sida:** [https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/medlemmar/](https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/medlemmar/)
 
 - Interaktivt diagram: nyregistreringar per månad och ackumulerad tillväxt
 - Filter för år (2025 / 2026 / hela perioden)
 - Uppdelning per typ: familjemedlemskap och enskilt medlemskap
-- Trippelklick på stapel visar förnamn + initial för den månaden (nov 2025 hårdkodat; övriga månader kräver lokal datafil)
+- Trippelklick på stapel visar förnamn för den månaden (nov 2025 hårdkodat; övriga månader kräver lokal datafil)
 
 > **OBS – Personuppgifter:** Rådata och namnlistor från Wondr lagras
 > enbart lokalt och ingår inte i detta repo (se `.gitignore` i `medlemmar/`).
 
-### Aktuell statistik (maj 2026)
+### Aktuell statistik (augusti 2026)
 
 | Typ | Antal |
 |-----|-------|
-| Familjemedlemskap | 446 |
-| Enskilda medlemskap | 884 |
-| **Totalt** | **1 330** |
-| Netto nya efter bastuöppning (juli 2025) | 773 |
+| Familjemedlemskap | 445 \* |
+| Enskilda medlemskap | 861 \* |
+| **Totalt** | **1 326** |
+| Netto nya efter bastuöppning (juli 2025) | 769 |
+
+\* Fördelningen mellan familj och enskilt är uppskattad. Totalen kommer från Wondr.
 
 Källa: [Wondr Subscribers/Count2](https://bjerredssaltsjobad.wondr.se/w_report/reports/report/Subscribers/Count2) *(kräver inloggning)*
 
@@ -156,17 +160,28 @@ Inpasseringsdata lagras i **Firebase Realtime Database** (projekt: `skylt-e0c45`
 
 ---
 
+## Månadsrutinen för inpasseringarna
+
+1. Förra månadens siffror matas in på [data.html](https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/inpasseringar/data.html) (inloggning). Sidorna visar dem direkt.
+2. Säg till Claude: *"Kör månadsrutinen"*. Skriptet [manadssynk.py](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/manadssynk.py) kontrollerar att månaden är komplett och kopierar siffrorna till reservkopian (`BASE_DATA`) och [data.md](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/inpasseringar/data.md). Det steget startar inte av sig självt.
+
+Alla steg står i [skillen bjerred-firebase-sync](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/SKILL.md).
+
+---
+
 ## AI-verktyg och projektminne
 
-Det här projektet använder Claude (via Cursor) för AI-assisterad kodning och dataanalys.
+Det här projektet använder Claude (i Cursor och Claude Code) för AI-assisterad kodning och dataanalys.
 
 | Fil | Syfte |
 |---|---|
-| [CLAUDE.md](CLAUDE.md) | AI-agentens projektminne – regler, status, ändringslogg. Läses automatiskt av Claude varje session. |
-| [RULES-OVERVIEW.md](RULES-OVERVIEW.md) | Register över alla aktiva regler och skills för projektet. |
-| [.cursor/skills/bjerred-firebase-sync/SKILL.md](.cursor/skills/bjerred-firebase-sync/SKILL.md) | Skill för månadssynk: hämtar data från Firebase, jämför mot BASE_DATA i data.html/index.html och uppdaterar data.md. Kör varje månad. |
+| [CLAUDE.md](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/CLAUDE.md) | AI-agentens projektminne: regler, status och ändringslogg |
+| [RULES-OVERVIEW.md](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/RULES-OVERVIEW.md) | Register över regler och skills för projektet |
+| [SKILL.md för månadsrutinen](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/SKILL.md) | Skill för månadsrutinen ovan. Claude Code hittar den via en pekare i `.claude/skills/` |
 
-**Använda skillet:** Säg till Claude: *"Kör månadssynken för Bjerreds inpasseringsdata"* – inget annat behövs.
 ---
 
-## Senast uppdaterad: 2026-11-12
+## Repo
+
+- GitHub: https://github.com/kentlundgren/foreningar/tree/main/BjerredsSaltsjobad
+- Lokal sökväg: `C:\Users\kentl\OneDrive\AI\Claude\foreningar\BjerredsSaltsjobad`
