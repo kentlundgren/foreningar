@@ -17,6 +17,19 @@ Projektspecifika CLAUDE.md-filer kan lägga till eller precisera regler, men des
 | 2026-04-20 | Regel tillagd: Kent hanterar alltid git commit och push till GitHub själv – Claude ska aldrig committa eller pusha utan explicit uppmaning. |
 | 2026-05-11 | Regel tillagd: Claude ska alltid kontrollera att Kent befinner sig i rätt projekt och rätt mapp innan CLAUDE.md eller projektfiler uppdateras. |
 | 2026-11-11 | Nytt avsnitt: hörnparet `{ } GitHub` (vänster) + `</> teknik` (höger, modal) ska finnas på varje ny .html-fil. |
+| 2026-12-16 | Ny regel: kontrollera vid varje sessionsstart att arbetet sker i Kents lokala mapp, inte i en molnkopia. |
+
+---
+
+## Sessionsstart – arbeta alltid i Kents lokala mapp, aldrig i molnet
+
+> **INSTRUKTION TILL CLAUDE:** I början av varje session, innan något ändras:
+> - Visa sökvägen du arbetar i och repots git-remote, och be Kent bekräfta att det är rätt mapp. Vänta på svaret.
+> - Når du bara en molnkopia eller en tillfällig klon: stoppa och säg det.
+> - Klona aldrig och lägg aldrig till repon i molnet på eget initiativ.
+> - Ändra aldrig en molnkopia som om den vore Kents riktiga filer.
+>
+> Kents mappar för de här projekten ligger under `C:\Users\kentl\OneDrive\AI\Claude\foreningar\`.
 
 ---
 
