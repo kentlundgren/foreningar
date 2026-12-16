@@ -66,6 +66,7 @@ för att Claude och Kent ska kunna fortsätta arbetet i en ny session utan att t
 | 2026-11-21 | `inpasseringar/data.html`: delningsbild `og-data.jpg` (kallbadhus på pålar, kortläsare och tabellutdrag jan–mar 2026, avslutade månader) + Open Graph/Twitter-taggar. Bilden ritas av `og_data.py` |
 | 2026-11-21 | Extra metataggar på `index.html`, `inpasseringar/index.html`, `data.html`, `engangsintraden.html` och `trangsel.html`: `meta description`, `link rel=canonical`, `og:image:type` och `twitter:image:alt`. `og:url` och `canonical` pekar på samma adress. `inpasseringar/index.html` använder mappadressen `.../inpasseringar/` (`og:url` ändrad från `.../index.html`) |
 | 2026-12-16 | `inpasseringar/`: BASE_DATA, `data.md` och synk-skillen synkade (okt Restaurangen och nov 2026). Rättat att kategoridiagrammet i `index.html` alltid visade BASE_DATA i stället för Firebase. Direktlänk `#kategori` |
+| 2026-12-16 | Skillen `bjerred-firebase-sync` omgjord till hela månadsrutinen med skriptet `manadssynk.py` (ingen inskriven tabell), pekare i `.claude/skills/` och i användarmappen |
 
 ---
 
@@ -445,10 +446,11 @@ bjerred-inpasseringar/
 > *"Vill du att jag kör månadssynken? Jag jämför BASE_DATA i HTML-filerna mot Firebase
 > och säger till om något saknas."*
 >
-> **Hur:** Läs skill-filen och följ stegen:
-> `C:\Users\kentl\.cursor\skills\bjerred-firebase-sync\SKILL.md`
+> **Hur:** Läs `.cursor/skills/bjerred-firebase-sync/SKILL.md` och följ alla stegen. Skriptet `manadssynk.py` i samma mapp
+> jämför och uppdaterar, så inga värden skrivs in för hand.
 >
-> **Filer som berörs:** `inpasseringar/data.html` + `inpasseringar/index.html` (BASE_DATA måste alltid vara identisk i båda)
+> **Filer som berörs:** `inpasseringar/data.html`, `inpasseringar/index.html` (BASE_DATA måste vara
+> identisk i båda) och `inpasseringar/data.md`
 
 ---
 

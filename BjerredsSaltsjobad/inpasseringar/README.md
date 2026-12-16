@@ -47,7 +47,7 @@ Sidorna visar bara summerade antal. Besökare på engångssidan har koder (B001 
 ## Uppdatera varje månad
 
 1. Logga in på [data.html](https://kentlundgren.github.io/foreningar/BjerredsSaltsjobad/inpasseringar/data.html) och lägg in den nya månadens siffror.
-2. Kör månadssynken ([skillen bjerred-firebase-sync](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/SKILL.md)): den jämför Firebase mot `BASE_DATA` och uppdaterar `index.html`, `data.html` och `data.md`.
+2. Kör månadsrutinen ([skillen bjerred-firebase-sync](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/SKILL.md), skriv "kör månadsrutinen"): skriptet [manadssynk.py](https://github.com/kentlundgren/foreningar/blob/main/BjerredsSaltsjobad/.cursor/skills/bjerred-firebase-sync/manadssynk.py) jämför Firebase mot filerna och uppdaterar `index.html`, `data.html` och `data.md`.
 3. Delningsbilderna ritas om vid behov, till exempel när LÅT flyttat sig märkbart (se `og_trangsel.py`).
 
 ## Repo
