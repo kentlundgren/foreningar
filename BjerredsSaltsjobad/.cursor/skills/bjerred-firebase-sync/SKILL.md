@@ -2,7 +2,7 @@
 name: bjerred-firebase-sync
 description: Check and synchronize BASE_DATA and data.md in Bjerreds Saltsjobad inpasseringar files against Firebase Realtime Database. Use when Kent asks to check if BASE_DATA is in sync with Firebase, when new monthly data needs to be added, run monthly sync, or update inpasseringar data.
 created: 2026-06-05
-updated: 2026-06-05
+updated: 2026-12-16
 ---
 
 # Bjerreds Saltsjobad – BASE_DATA/Firebase Sync Check
@@ -62,11 +62,11 @@ $base = @{
     "Medlemmar ${dash} Wonder"         = @(0,0,0,0,0,0,120,1359,1729,1993,2443,2513)
   }
   "2026" = @{
-    "Restaurangen/badbiljetter"        = @(643,665,600,359,417,$null,$null,$null,$null,$null,$null,$null)
-    "SMS/Swish-biljetter"              = @(1114,751,1006,913,777,$null,$null,$null,$null,$null,$null,$null)
-    "Eng${a}ngsbadare ${dash} Wondr"   = @(17,13,38,31,173,$null,$null,$null,$null,$null,$null,$null)
-    "Medlemmar ${dash} armband"        = @(492,119,95,90,55,$null,$null,$null,$null,$null,$null,$null)
-    "Medlemmar ${dash} Wonder"         = @(2627,2445,3663,3293,3417,$null,$null,$null,$null,$null,$null,$null)
+    "Restaurangen/badbiljetter"        = @(643,665,600,359,417,316,392,505,554,345,342,$null)
+    "SMS/Swish-biljetter"              = @(1114,751,1006,913,777,445,394,475,585,653,796,$null)
+    "Eng${a}ngsbadare ${dash} Wondr"   = @(17,13,38,31,173,104,128,153,247,419,474,$null)
+    "Medlemmar ${dash} armband"        = @(492,119,95,90,55,42,35,19,7,5,5,$null)
+    "Medlemmar ${dash} Wonder"         = @(2627,2445,3663,3293,3417,3312,3635,4099,3850,3589,3876,$null)
   }
 }
 

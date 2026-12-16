@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Inpasseringar – Bjerreds Saltsjöbad</title>
 
+  <!-- UPPDATERING 2026-12-16: kategoridiagrammet läser Firebase-datan, direktlänk #kategori, BASE_DATA synkad (okt och nov 2026). -->
   <!-- UPPDATERING 2026-11-12: tredje sammanfattningskortet visar Löpande årstal (LÅT) – senaste 12 hela månaderna – med förklaring och jämförelse mot föregående LÅT vid hovring/fokus/tryck. -->
   <!-- UPPDATERING 2026-11-11: hörnparet { } GitHub + </> teknik (modal) tillagt; knappen "Lägg till / uppdatera data", inmatningsmodalen, "Återställ originaldata"
        och localStorage-overrides borttagna (rester från före Firebase). Inmatning görs i data.html. -->
@@ -354,6 +355,20 @@
     .tech-card { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 0.7rem 0.8rem; }
     .tech-card h4 { font-size: 0.9rem; margin-bottom: 0.25rem; }
     .tech-card p { font-size: 0.82rem; color: #444; line-height: 1.4; }
+    /* ---- Direktlänk till avsnitt (2026-12-16) ----------------------- */
+    #kategori { scroll-margin-top: 1rem; }      /* lite luft ovanför vid hopp */
+    .harankare { cursor: pointer; }             /* rubriken går att klicka på */
+    .ankarlank {
+      margin-left: 0.3rem;
+      text-decoration: none;
+      color: #7f8c8d;
+      opacity: 0;                               /* # syns först vid hovring/fokus */
+    }
+    .harankare:hover .ankarlank,
+    .ankarlank:focus-visible { opacity: 1; }
+    @media (hover: none) { .ankarlank { opacity: 0.6; } }  /* pekskärm: alltid synlig */
+    .ankarmeddelande { font-size: 0.75rem; color: #1e8449; margin: 0; }
+    .ankarmeddelande:empty { display: none; }
   </style>
 </head>
 <body>
@@ -440,8 +455,13 @@
   <!-- ============================================================
        DIAGRAM 2 – Stapeldiagram per kategori, välj år med flikar
        ============================================================ -->
-  <div class="chart-section">
-    <h2>Inpasseringar per kategori och månad</h2>
+  <!-- Direktlänk (2026-12-16): .../inpasseringar/#kategori. Ändra inte id:t, länken kan vara delad. -->
+  <div class="chart-section" id="kategori">
+    <h2 class="harankare">
+      Inpasseringar per kategori och månad
+      <a class="ankarlank" href="#kategori" aria-label="Kopiera direktlänk till diagrammet">#</a>
+    </h2>
+    <p class="ankarmeddelande" role="status"></p>
     <p class="subtitle">Välj år för att se hur inpasseringarna fördelar sig på kategorierna.</p>
     <div class="year-tabs" id="yearTabs">
       <button class="year-tab"        onclick="showCategoryChart(2024, this)">2024</button>
@@ -527,6 +547,33 @@
 
 
 <script>
+  // Direktlänk (2026-12-16): klick på rubriken eller # sätter URL#ankare och kopierar länken
+  (function () {
+    document.querySelectorAll('.harankare').forEach(function (rubrik) {
+      var lank = rubrik.querySelector('.ankarlank');
+      var ruta = rubrik.parentElement.querySelector('.ankarmeddelande');
+
+      rubrik.addEventListener('click', function (e) {
+        e.preventDefault();                                   // inget hopp, sidan står kvar
+        history.replaceState(null, '', lank.getAttribute('href'));
+        var adress = location.href;
+
+        // Visa bekräftelsen en stund
+        function visa(text) {
+          ruta.textContent = text;
+          setTimeout(function () { ruta.textContent = ''; }, 4000);
+        }
+        if (!navigator.clipboard) { visa('Länken står i adressfältet.'); return; }
+        navigator.clipboard.writeText(adress).then(
+          function () { visa('Direktlänk kopierad: ' + adress); },
+          function () { visa('Länken står i adressfältet.'); }
+        );
+      });
+    });
+  })();
+</script>
+
+<script>
 /* ================================================================
    INPASSERINGSDATA – Bjerreds Saltsjöbad
    ================================================================
@@ -562,10 +609,11 @@ const BASE_DATA = {
   /* Uppdatering 2026-09-07: jun–aug hårdkodade (hämtat från Firebase). */
   /* Uppdatering 2026-10-18: aug Restaurangen + sep alla kategorier (hämtat från Firebase). */
   /* Uppdatering 2026-11-11: okt SMS/Swish, armband, Wondr (och Engångsbadare) från Firebase. Okt Restaurangen saknas ännu. */
-  'Restaurangen/badbiljetter': [ 643,  665,  600,  359,  417,  316,  392,  505,  554, null, null, null],
-  'SMS/Swish-biljetter':       [1114,  751, 1006,  913,  777,  445,  394,  475,  585,  653, null, null],
-  'Medlemmar – armband':       [ 492,  119,   95,   90,   55,   42,   35,   19,    7,    5, null, null],
-  'Medlemmar – Wonder':        [2627, 2445, 3663, 3293, 3417, 3312, 3635, 4099, 3850, 3589, null, null]
+  /* Uppdatering 2026-12-16: okt Restaurangen och hela november från Firebase. */
+  'Restaurangen/badbiljetter': [ 643,  665,  600,  359,  417,  316,  392,  505,  554,  345,  342, null],
+  'SMS/Swish-biljetter':       [1114,  751, 1006,  913,  777,  445,  394,  475,  585,  653,  796, null],
+  'Medlemmar – armband':       [ 492,  119,   95,   90,   55,   42,   35,   19,    7,    5,    5, null],
+  'Medlemmar – Wonder':        [2627, 2445, 3663, 3293, 3417, 3312, 3635, 4099, 3850, 3589, 3876, null]
 }
 };
 
@@ -806,7 +854,10 @@ function showCategoryChart(year, tabEl) {
     tabEl.classList.add('active');
   }
 
-  const data     = loadData();
+  /* Uppdatering 2026-12-16: läs Firebase-datan (_activeData) när den finns.
+     loadData() ger alltid reservkopian BASE_DATA och används bara innan
+     Firebase har svarat. */
+  const data     = _activeData || loadData();
   const yearData = data[year] || {};
   const cats     = Object.keys(yearData);
 
