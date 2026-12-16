@@ -7,7 +7,7 @@ Uppdateras när regler eller skills tillkommer eller ändras.
 
 ## Globala regler (gäller ALLA projekt automatiskt)
 
-Dessa regler finns i `ClaudeCowork/.cursor/rules/` och läses av Claude i varje projekt.
+Dessa regler finns i `foreningar/.cursor/rules/` och läses av Cursor.
 
 | Fil | Vad den gör |
 |---|---|
@@ -39,16 +39,17 @@ Plats: `C:\Users\kentl\.cursor\skills\`
 
 | Mapp | Vad den gör | Aktiveras när du säger... |
 |---|---|---|
-| `bjerred-firebase-sync/` | Jämför BASE_DATA mot Firebase Realtime Database och rapporterar avvikelser. Uppdaterar data.html och index.html om något saknas. | "Kör månadssynken" / "Kontrollera Firebase-synken" |
+| `bjerred-firebase-sync/` | Pekare till projektskillen nedan. | "Kör månadsrutinen" |
 
 ### Projektskills – lokala i detta projekt
 
-Plats: `BjerredsSaltsjobad/.cursor/skills/`
+Plats: `BjerredsSaltsjobad/.cursor/skills/`. Claude Code läser `.claude/skills/`, där det ligger en pekare för `bjerred-firebase-sync` och för `bjerred-webbplats`.
 
 | Mapp | Vad den gör | Aktiveras när du säger... |
 |---|---|---|
-| `bjerred-firebase-sync/` | Jämför BASE_DATA mot Firebase RTDB; månadssynk för inpasseringar. | "Kör månadssynken" / "Kontrollera Firebase-synken" |
+| `bjerred-firebase-sync/` | Hela månadsrutinen för inpasseringarna: skriptet `manadssynk.py` kontrollerar Firebase och uppdaterar `index.html`, `data.html` och `data.md`. | "Kör månadsrutinen" / "Kör månadssynken" |
 | `firebase-backend/` | Generell setup av Firebase-backend (RTDB + Firestore, Auth, rules, migration) för statiska webbappar. Kan kopieras till `~/.cursor/skills/` när den är mogen. | "Koppla till Firebase" / "Skapa databas-backend" / "Firebase-setup" |
+| `bjerred-webbplats/` (i `.agents/skills/`) | Kunskapsunderlag om webbplatsen och domänerna: DNS, e-post, hosting och leverantörsbyte. | Frågor om bjerredskallbadhus.se eller domänerna |
 
 ---
 
@@ -65,4 +66,4 @@ Om du vill att Claude ska *göra* något specifikt på begäran → skill.
 
 ---
 
-## Senast uppdaterad: 2026-06-23
+## Senast uppdaterad: 2026-12-16
