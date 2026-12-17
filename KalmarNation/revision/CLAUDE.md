@@ -1,6 +1,6 @@
 # CLAUDE.md – Revisionsinstruktion för Kalmar Nation i Lund
 
-*Version 4.11, 2026-06-21 – ersätter version 4.10*
+*Version 4.12, 2026-12-17 – ersätter version 4.11*
 
 ---
 
@@ -548,7 +548,7 @@ När förslag på e-post eller annan text som ska skickas vidare tas fram, ska t
 
 **Ton och formulering i revisionsanteckningar:** Index-filerna är professionella revisionsdokument som ekonomiansvarig (PQe), styrelse och övriga intressenter kan läsa. Anteckningarna ska formuleras som om revisorn kommunicerar direkt och självständigt – aldrig på ett sätt som avslöjar intern arbetsprocess, utkast eller att revisorn valt bland alternativa formuleringar. Skriv inte t.ex. "Kent valde Alternativ 2" eller "Kent svarade med en balanserad formulering". Skriv i stället vad revisorn faktiskt kommunicerade i sak: "Kent klargjorde att... och bad om ett ställningstagande." Tänk alltid: *kan Daniel eller Cas läsa detta utan att det uppfattas som oprofessionellt?*
 
-**Personnamn får inte förekomma i index-HTML-filerna.** Dessa filer är publikt tillgängliga via GitHub Pages och ska följa GDPR-principen om minimering av personuppgifter. Använd i stället: roller ("PQe", "ekonomiansvarig", "styrelseledamot", "tidigare kuratelsmedlem"), initialer ("DK", "CA") eller befattningsbeteckningar ("PQe 2025", "PQe 2026"). Regeln gäller alla namn – nuvarande och tidigare funktionärer, leverantörskontakter och övriga personer som nämns i revisionsdokumentationen. Vid redigering av befintliga index-filer: kontrollera alltid att inga personnamn finns kvar när ändringar sparas.
+**Personnamn får inte förekomma i index-HTML-filerna.** Dessa filer är publikt tillgängliga via GitHub Pages och ska följa GDPR-principen om minimering av personuppgifter. Använd i stället: roller ("PQe", "ekonomiansvarig", "styrelseledamot", "tidigare kuratelsmedlem"), initialer ("DK", "CA") eller befattningsbeteckningar ("PQe 2025", "PQe 2026"). Förklara aldrig att en beteckning är initialer: skriv "PQe för 2026 är CAH", inte "PQe 2026 har initialerna CAH". Vi är medvetet vaga om vem som avses. Regeln gäller alla namn – nuvarande och tidigare funktionärer, leverantörskontakter och övriga personer som nämns i revisionsdokumentationen. Vid redigering av befintliga index-filer: kontrollera alltid att inga personnamn finns kvar när ändringar sparas.
 
 ---
 
@@ -588,4 +588,4 @@ Revisionen utgår från god revisionssed i Sverige. Nedan anges relevanta källo
 
 ---
 
-*Denna instruktion gäller Kalmar Nation i Lund och ska alltid läsas tillsammans med skillen `lekmannarevision` (generell revisionsmetodik). Version 4.11, 2026-06-21.*
+*Denna instruktion gäller Kalmar Nation i Lund och ska alltid läsas tillsammans med skillen `lekmannarevision` (generell revisionsmetodik). Version 4.12, 2026-12-17.*
