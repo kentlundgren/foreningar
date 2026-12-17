@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <!-- UPPDATERING 2026-12-17: att göra för PQe överst, hopfällda anteckningar, förkortningar, teknikruta. Version 1.3. -->
+  <!-- UPPDATERING 2026-12-17: länk till varje rubrik och steg, orange bara för varning, mjukare ton. Version 1.4. -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Audit of Kalmar Nation's annual accounts 2026 – project overview and review status." />
@@ -19,14 +20,14 @@
       margin-left: 0.4rem;
     }
     .badge-ok     { background: #c6f6d5; color: #22543d; }
-    .badge-warn   { background: #fefcbf; color: #744210; }
+    .badge-warn   { background: #fbd38d; color: #7b341e; }
     .badge-open   { background: #bee3f8; color: #2a4365; }
-    .badge-sample { background: #fbd38d; color: #7b341e; }
+    .badge-sample { background: transparent; color: inherit; border: 1px solid currentColor; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       .badge-ok     { background: #276749; color: #c6f6d5; }
-      .badge-warn   { background: #7b4710; color: #fefcbf; }
+      .badge-warn   { background: #7b341e; color: #fbd38d; }
       .badge-open   { background: #2b4c7e; color: #bee3f8; }
-      .badge-sample { background: #7b341e; color: #fbd38d; }
+      .badge-sample { background: transparent; color: inherit; }
     }
     .meta {
       font-size: 0.82rem;
@@ -162,7 +163,7 @@
 
     <!-- ===== Att göra för PQe ===== -->
     <section aria-labelledby="todo-heading">
-      <h2 id="todo-heading">What the PQe needs to do</h2>
+      <h2 id="todo-heading">Before the 2026 accounts</h2>
       <div class="card">
         <p>PQe is the nation's prokurator ekonomi (finance officer). The initials of the 2026 PQe are CAH.</p>
         <ol>
@@ -207,8 +208,9 @@
         <p>
           Below are all parts of the audit and how far the work has progressed.
           <span class="badge badge-ok">Approved</span> = complete with no issues &nbsp;
-          <span class="badge badge-warn">Warning</span> = something needs investigating &nbsp;
-          <span class="badge badge-open">Open</span> = not yet started or awaiting documentation
+          <span class="badge badge-warn">Warning</span> = something is unclear or wrong and needs to be looked into &nbsp;
+          <span class="badge badge-open">Open</span> = not yet started or awaiting documentation &nbsp;
+          <span class="badge badge-sample">Voucher list</span> = the step is based on the list of vouchers
         </p>
 
         <table class="sum-table" aria-label="Status per review item">
@@ -218,7 +220,7 @@
           <tbody>
 
             <!-- ── STEP 1 – Risk assessment ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-1">
               <td><span class="step-num">1</span>Risk assessment before the review</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -231,7 +233,7 @@
             </tr>
 
             <!-- ── STEP 2 – Bank reconciliation ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-2">
               <td><span class="step-num">2</span>Bank reconciliation</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -244,7 +246,7 @@
             </tr>
 
             <!-- ── STEP 3a – Result = change in equity ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-3a">
               <td><span class="step-num">3a</span>Result = change in equity – initial check</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -257,7 +259,7 @@
             </tr>
 
             <!-- ── STEP 3b – Final confirmation ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-3b">
               <td><span class="step-num">3b</span>Final confirmation of the result</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -270,7 +272,7 @@
             </tr>
 
             <!-- ── STEP 4 – Continuity check ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-4">
               <td><span class="step-num">4</span>Continuity check – CB = OB next year</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -290,7 +292,7 @@
             </tr>
 
             <!-- ── STEP 5 – Sample checks ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-5">
               <td><span class="step-num">5</span>Sample checks on vouchers <span class="badge badge-sample">Voucher list</span></td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -304,7 +306,7 @@
             </tr>
 
             <!-- ── STEP 6 – Comparative analysis ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-6">
               <td><span class="step-num">6</span>Comparative analysis year by year</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -317,7 +319,7 @@
             </tr>
 
             <!-- ── STEP 7 – Receivables ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-7">
               <td><span class="step-num">7</span>Receivables – age analysis and doubtful debts <span class="badge badge-sample">Voucher list</span></td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -334,7 +336,7 @@
             </tr>
 
             <!-- ── STEP 8 – Fraud check ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-8">
               <td><span class="step-num">8</span>Fraud check <span class="badge badge-sample">Voucher list</span></td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -348,7 +350,7 @@
             </tr>
 
             <!-- ── STEP 9 – Governance review ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-9">
               <td><span class="step-num">9</span>Governance review – the board's management</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -361,7 +363,7 @@
             </tr>
 
             <!-- ── STEP 10 – Audit report ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="step-10">
               <td><span class="step-num">10</span>Full audit report</td>
               <td><span class="badge badge-open">Not started</span></td>
             </tr>
@@ -382,14 +384,14 @@
     <details class="log-entry" open>
       <summary><h2 id="notes-20261217-heading">Review notes as of 2026-12-17</h2> <span class="badge badge-ok">Kick-off</span></summary>
       <div class="card">
-        <p>The 2026 PQe has made contact ahead of the annual accounts. A kick-off meeting is planned for January. The process for this and future audits is described in <a href="https://github.com/kentlundgren/foreningar/blob/main/KalmarNation/revision/PRD_revisionsprocess_eng.md">a draft</a>.</p>
+        <p>The 2026 PQe has made contact ahead of the annual accounts. A kick-off meeting is planned for January.</p>
       </div>
     </details>
     <details class="log-entry">
       <summary><h2 id="notes-20260621-heading">2026-06-21: the 2025 audit is closed</h2> <span class="badge badge-ok">Closed</span></summary>
       <div class="card">
         <p>The nation meeting approved the 2025 accounts on 27 May 2026. The result is confirmed at <strong>SEK 645,262.92</strong>.</p>
-        <p>The items for the 2026 PQe are listed under <a href="#todo-heading">What the PQe needs to do</a>.</p>
+        <p>The items for the 2026 PQe are listed under <a href="#todo-heading">Before the 2026 accounts</a>.</p>
         <p>Early in the 2026 audit, check that the amount on account 7210 is reasonable compared with the year before and that the invoice is on file.</p>
       </div>
     </details>
@@ -412,7 +414,7 @@
   </main>
 
   <footer>
-    <p>Kalmar Nation · audit · <span id="footer-year"></span> · <a href="index.html">Audit overview</a> · Version 1.3 · 2026-12-17</p>
+    <p>Kalmar Nation · audit · <span id="footer-year"></span> · <a href="index.html">Audit overview</a> · Version 1.4 · 2026-12-17</p>
   </footer>
 
   <a class="github-link"

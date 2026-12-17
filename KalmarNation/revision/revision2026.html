@@ -2,6 +2,7 @@
 <html lang="sv">
 <head>
   <!-- UPPDATERING 2026-12-17: att göra för PQe överst, hopfällda anteckningar, förkortningar, teknikruta. Version 1.3. -->
+  <!-- UPPDATERING 2026-12-17: länk till varje rubrik och steg, orange bara för varning, mjukare ton. Version 1.4. -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Revision av Kalmar Nations bokslut 2026 – projektöversikt och granskningsstatus." />
@@ -19,14 +20,14 @@
       margin-left: 0.4rem;
     }
     .badge-ok     { background: #c6f6d5; color: #22543d; }
-    .badge-warn   { background: #fefcbf; color: #744210; }
+    .badge-warn   { background: #fbd38d; color: #7b341e; }
     .badge-open   { background: #bee3f8; color: #2a4365; }
-    .badge-sample { background: #fbd38d; color: #7b341e; }
+    .badge-sample { background: transparent; color: inherit; border: 1px solid currentColor; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       .badge-ok     { background: #276749; color: #c6f6d5; }
-      .badge-warn   { background: #7b4710; color: #fefcbf; }
+      .badge-warn   { background: #7b341e; color: #fbd38d; }
       .badge-open   { background: #2b4c7e; color: #bee3f8; }
-      .badge-sample { background: #7b341e; color: #fbd38d; }
+      .badge-sample { background: transparent; color: inherit; }
     }
     .meta {
       font-size: 0.82rem;
@@ -163,7 +164,7 @@
 
     <!-- ===== Att göra för PQe ===== -->
     <section aria-labelledby="todo-heading">
-      <h2 id="todo-heading">Det här behöver PQe göra</h2>
+      <h2 id="todo-heading">Inför bokslutet 2026</h2>
       <div class="card">
         <p>PQe är nationens prokurator ekonomi (ekonomiansvarig). PQe 2026 har initialerna CAH.</p>
         <ol>
@@ -208,7 +209,8 @@
         <p>
           Nedan visas alla delar som ingår i revisionen och hur långt arbetet kommit.
           <span class="badge badge-ok">Godkänd</span> = klart utan anmärkning &nbsp;
-          <span class="badge badge-warn">Varning</span> = något behöver utredas &nbsp;
+          <span class="badge badge-warn">Varning</span> = något är oklart eller fel och behöver utredas &nbsp;
+          <span class="badge badge-sample">Verifikationslista</span> = steget utgår från verifikationslistan &nbsp;
           <span class="badge badge-open">Öppen</span> = ej påbörjad eller inväntar underlag
         </p>
 
@@ -219,7 +221,7 @@
           <tbody>
 
             <!-- ── STEG 1 – Riskbedömning ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-1">
               <td><span class="step-num">1</span>Riskbedömning inför granskningen</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -232,7 +234,7 @@
             </tr>
 
             <!-- ── STEG 2 – Bankavstämning ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-2">
               <td><span class="step-num">2</span>Bankavstämning</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -245,7 +247,7 @@
             </tr>
 
             <!-- ── STEG 3a – Resultat = förändring av eget kapital ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-3a">
               <td><span class="step-num">3a</span>Resultat = förändring av eget kapital – initial kontroll</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -258,7 +260,7 @@
             </tr>
 
             <!-- ── STEG 3b – Slutgiltig bekräftelse ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-3b">
               <td><span class="step-num">3b</span>Slutgiltig bekräftelse av resultatet</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -271,7 +273,7 @@
             </tr>
 
             <!-- ── STEG 4 – Kontinuitetskontroll ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-4">
               <td><span class="step-num">4</span>Kontinuitetskontroll – UB = IB nästa år</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -280,7 +282,7 @@
                 <strong>Kontinuitet UB 2025 = IB 2026</strong>
                 <div class="meta">Kontrollerat i 2025 års revision: IB 2026 stämmer mot UB 2025 på samtliga konton. Öppningskontroll bekräftad.</div>
               </td>
-              <td><span class="badge badge-ok">Förbekräftad (2025 rs revision)</span></td>
+              <td><span class="badge badge-ok">Förbekräftad (2025 års revision)</span></td>
             </tr>
             <tr class="row-sub">
               <td>
@@ -291,7 +293,7 @@
             </tr>
 
             <!-- ── STEG 5 – Stickprov ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-5">
               <td><span class="step-num">5</span>Stickprov på verifikationer <span class="badge badge-sample">Verifikationslista</span></td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -305,7 +307,7 @@
             </tr>
 
             <!-- ── STEG 6 – Jämförelseanalys ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-6">
               <td><span class="step-num">6</span>Jämförelseanalys år för år</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -318,7 +320,7 @@
             </tr>
 
             <!-- ── STEG 7 – Fordringar ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-7">
               <td><span class="step-num">7</span>Fordringar – åldersanalys och osäkra fordringar <span class="badge badge-sample">Verifikationslista</span></td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -335,7 +337,7 @@
             </tr>
 
             <!-- ── STEG 8 – Bedrägerikontroll ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-8">
               <td><span class="step-num">8</span>Bedrägerikontroll <span class="badge badge-sample">Verifikationslista</span></td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -349,20 +351,20 @@
             </tr>
 
             <!-- ── STEG 9 – Förvaltningsgranskning ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-9">
               <td><span class="step-num">9</span>Förvaltningsgranskning – styrelsens arbete</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
             <tr class="row-sub">
               <td>
                 <strong>Granskning av verksamhetsberättelse och styrelsebeslut</strong>
-                <div class="meta">Verksamhetsberättelse för 2026 begärs. Kontroll att styrelsen agerat enligt stadgarna. Ambition för 2026 rs revision: komplettera med granskning av styrelsemötesprotokoll (ej genomfört 2025). Enligt stadgarna § 83 omfattar granskningen även husstyrelsens förvaltning och räkenskaper samt donationer som nationen förvaltar.</div>
+                <div class="meta">Verksamhetsberättelse för 2026 begärs. Kontroll att styrelsen agerat enligt stadgarna. Ambition för 2026 års revision: komplettera med granskning av styrelsemötesprotokoll (ej genomfört 2025). Enligt stadgarna § 83 omfattar granskningen även husstyrelsens förvaltning och räkenskaper samt donationer som nationen förvaltar.</div>
               </td>
               <td><span class="badge badge-open">Inväntar verksamhetsberättelse</span></td>
             </tr>
 
             <!-- ── STEG 10 – Revisionsberättelse ── -->
-            <tr class="row-group-header">
+            <tr class="row-group-header" id="steg-10">
               <td><span class="step-num">10</span>Fullständig revisionsberättelse</td>
               <td><span class="badge badge-open">Ej påbörjad</span></td>
             </tr>
@@ -383,14 +385,14 @@
     <details class="log-entry" open>
       <summary><h2 id="notes-20261217-heading">Revisionsanteckningar per 2026-12-17</h2> <span class="badge badge-ok">Uppstart</span></summary>
       <div class="card">
-        <p>PQe 2026 har tagit kontakt inför bokslutet. Ett uppstartsmöte planeras i januari. Processen för årets och kommande revisioner beskrivs i <a href="https://github.com/kentlundgren/foreningar/blob/main/KalmarNation/revision/PRD_revisionsprocess.md">ett utkast</a>.</p>
+        <p>PQe 2026 har tagit kontakt inför bokslutet. Ett uppstartsmöte planeras i januari.</p>
       </div>
     </details>
     <details class="log-entry">
       <summary><h2 id="notes-20260621-heading">2026-06-21: revisionen av 2025 avslutad</h2> <span class="badge badge-ok">Avslutad</span></summary>
       <div class="card">
         <p>Nationsmötet godkände bokslutet för 2025 den 27 maj 2026. Resultatet är bekräftat till <strong>645 262,92 kr</strong>.</p>
-        <p>Punkterna för PQe 2026 står under <a href="#todo-heading">Det här behöver PQe göra</a>.</p>
+        <p>Punkterna för PQe 2026 står under <a href="#todo-heading">Inför bokslutet 2026</a>.</p>
         <p>Kontrollera tidigt i granskningen av 2026 att beloppet på konto 7210 är rimligt jämfört med året innan och att fakturan finns som underlag.</p>
       </div>
     </details>
@@ -413,7 +415,7 @@
   </main>
 
   <footer>
-    <p>Kalmar Nation · revision · <span id="footer-year"></span> · <a href="index.html">Revisionsöversikt</a> · Version 1.3 · 2026-12-17</p>
+    <p>Kalmar Nation · revision · <span id="footer-year"></span> · <a href="index.html">Revisionsöversikt</a> · Version 1.4 · 2026-12-17</p>
   </footer>
 
   <a class="github-link"

@@ -332,9 +332,17 @@ details.log-entry > summary h2 { font-size: 1rem; margin: 0; }
 details.log-entry > .card { margin-top: 0.4rem; }
 
 /* "#" efter rubriker syns vid hovring och tangentbordsfokus */
-.anchor-link { opacity: 0; text-decoration: none; }
-:is(h2, h3):hover > .anchor-link,
-.anchor-link:focus { opacity: 0.6; }
+.has-anchor { cursor: pointer; }
+.anchor-link { opacity: 0.4; text-decoration: none; }
+.has-anchor:hover > .anchor-link,
+.anchor-link:focus { opacity: 1; }
+.anchor-toast {
+  position: fixed; bottom: 3.5rem; left: 50%; transform: translateX(-50%); z-index: 90;
+  background: var(--fg); color: var(--bg); border-radius: 6px;
+  padding: 0.35rem 0.8rem; font-size: 0.8rem;
+  opacity: 0; pointer-events: none; transition: opacity 0.2s;
+}
+.anchor-toast.show { opacity: 1; }
 
 /* Teknikknappen nere till höger, motsvarar GitHub-länken nere till vänster */
 .tech-btn {
