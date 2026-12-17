@@ -1,6 +1,6 @@
 # PRD: a reusable process for the lay audit of Kalmar Nation
 
-*Version 0.5, 17 December 2026. Draft. [På svenska](PRD_revisionsprocess.md).*
+*Version 0.6, 17 December 2026. Draft. [På svenska](PRD_revisionsprocess.md).*
 
 ## 1. Background
 
@@ -21,6 +21,9 @@ An audit process that can be used year after year. Whatever applies to one parti
 3. **Two languages.** Structure, process descriptions and pages exist in both Swedish and English, this year and in the future. Both versions are changed at the same time.
 4. **Replies to the PQe.** Before a reply, the AI tool drafts three alternatives and recommends one. The auditor chooses and sends it.
 5. **Kick-off meeting.** The auditor and the PQe meet in January, before the annual accounts are prepared.
+6. **A soft tone on the pages.** Our planning and internal instructions are not linked or mentioned. Readers who want to understand the process are referred to the guide.
+7. **Vagueness about people.** Roles are used. If initials are needed, they are not explained.
+8. **Colours.** Orange means warning and is used only once something is unclear or wrong. The list of vouchers is purple.
 
 **From the [statutes](Kalmar+Nations+stadgar+HT25-1.pdf)** (in Swedish)
 
@@ -87,14 +90,14 @@ Open items from 2025 are listed on [revision2026_eng.html](revision2026_eng.html
 
 ## 8. Open questions
 
-Before replying to the PQe:
+Asked in the reply to the PQe:
 
 1. When is the spring term nation meeting in 2027? It sets the latest date for handing over the accounts.
-2. Does the audit cover the house board and the donations (§ 83), and is there a second auditor (§ 79)?
 
 Can wait:
 
-3. How should already published documents be redacted, and should the git history be cleaned?
+2. Does the audit cover the house board and the donations (§ 83), and is there a second auditor (§ 79)?
+3. How should already published documents be redacted, and should the git history be cleaned? This also applies to names in files already published.
 4. How should documents be handed over and versions named?
 5. Should the process be a page of its own or part of the guide?
 

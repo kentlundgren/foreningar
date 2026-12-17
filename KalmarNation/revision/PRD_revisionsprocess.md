@@ -1,6 +1,6 @@
 # PRD: återanvändbar process för lekmannarevisionen av Kalmar Nation
 
-*Version 0.5, 2026-12-17. Utkast. [In English](PRD_revisionsprocess_eng.md).*
+*Version 0.6, 2026-12-17. Utkast. [In English](PRD_revisionsprocess_eng.md).*
 
 ## 1. Bakgrund
 
@@ -21,6 +21,9 @@ En process för revisionen som går att använda år efter år. Det som bara gä
 3. **Två språk.** Struktur, processbeskrivningar och sidor finns på svenska och engelska, i år och framåt. De två versionerna ändras samtidigt.
 4. **Svar till PQe.** Inför ett svar tar AI-verktyget fram tre alternativ och förordar ett. Revisorn väljer och skickar själv.
 5. **Uppstartsmöte.** Revisorn och PQe ses i januari, före bokslutet.
+6. **Mjuk ton på sidorna.** Vår planering och interna instruktioner länkas inte och nämns inte. Den som vill förstå processen hänvisas till guiden.
+7. **Vaghet om personer.** Roller används. Behövs initialer förklaras de inte.
+8. **Färger.** Orange betyder varning och används först när något är oklart eller fel. Verifikationslistan är lila.
 
 **Ur [stadgarna](Kalmar+Nations+stadgar+HT25-1.pdf)**
 
@@ -87,14 +90,14 @@ Maskeringen görs så att texten inte går att kopiera fram under den svarta rut
 
 ## 8. Öppna frågor
 
-Före svaret till PQe:
+Frågas i svaret till PQe:
 
 1. När hålls vårterminens nationsmöte 2027? Det styr när bokslutet senast ska lämnas.
-2. Omfattar granskningen husstyrelsen och donationerna (§ 83), och finns det en andra revisor (§ 79)?
 
 Kan vänta:
 
-3. Hur ska redan publicerade underlag maskeras, och ska git-historiken rensas?
+2. Omfattar granskningen husstyrelsen och donationerna (§ 83), och finns det en andra revisor (§ 79)?
+3. Hur ska redan publicerade underlag maskeras, och ska git-historiken rensas? Det gäller även namn i redan publicerade filer.
 4. Hur ska underlag lämnas över och versioner namnges?
 5. Ska processen bli en egen sida eller en del av guiden?
 
