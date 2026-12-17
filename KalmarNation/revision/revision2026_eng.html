@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- UPPDATERING 2026-12-17: verifikationslistan har lila färg. Version 1.5. -->
   <!-- UPPDATERING 2026-12-17: att göra för PQe överst, hopfällda anteckningar, förkortningar, teknikruta. Version 1.3. -->
   <!-- UPPDATERING 2026-12-17: länk till varje rubrik och steg, orange bara för varning, mjukare ton. Version 1.4. -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Audit of Kalmar Nation's annual accounts 2026 – project overview and review status." />
   <title>Kalmar Nation – audit 2026</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261217" />
   <style>
     /* Status badges */
     .badge {
@@ -22,12 +23,10 @@
     .badge-ok     { background: #c6f6d5; color: #22543d; }
     .badge-warn   { background: #fbd38d; color: #7b341e; }
     .badge-open   { background: #bee3f8; color: #2a4365; }
-    .badge-sample { background: transparent; color: inherit; border: 1px solid currentColor; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
       .badge-ok     { background: #276749; color: #c6f6d5; }
       .badge-warn   { background: #7b341e; color: #fbd38d; }
       .badge-open   { background: #2b4c7e; color: #bee3f8; }
-      .badge-sample { background: transparent; color: inherit; }
     }
     .meta {
       font-size: 0.82rem;
@@ -414,7 +413,7 @@
   </main>
 
   <footer>
-    <p>Kalmar Nation · audit · <span id="footer-year"></span> · <a href="index.html">Audit overview</a> · Version 1.4 · 2026-12-17</p>
+    <p>Kalmar Nation · audit · <span id="footer-year"></span> · <a href="index.html">Audit overview</a> · Version 1.5 · 2026-12-17</p>
   </footer>
 
   <a class="github-link"
@@ -438,7 +437,7 @@
     </div>
   </div>
 
-  <script src="script.js" defer></script>
-  <script src="revision2026.js" defer></script>
+  <script src="script.js?v=20261217" defer></script>
+  <script src="revision2026.js?v=20261217" defer></script>
 </body>
 </html>

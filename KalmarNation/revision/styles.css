@@ -371,3 +371,10 @@ details.log-entry > .card { margin-top: 0.4rem; }
 }
 .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
 .tech-card { border: 1px solid var(--border); border-radius: 8px; padding: 0.2rem 0.9rem; font-size: 0.88rem; }
+
+/* Verifikationslistan har en egen färg på alla sidor och år: lila.
+   Orange betyder varning och gult är inmatningsfält, så de används inte här. */
+.badge-sample { background: #e9d8fd; color: #44337a; }
+@media (prefers-color-scheme: dark) {
+  .badge-sample { background: #44337a; color: #e9d8fd; }
+}

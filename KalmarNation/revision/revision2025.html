@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
+  <!-- UPPDATERING 2026-12-17: verifikationslistan har lila färg. Version 3.9. -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Revision av Kalmar Nations bokslut 2025 – projektöversikt, granskning, anteckningar." />
   <title>Kalmar Nation – revision 2025</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261217" />
   <style>
     /* Statusmärken */
     .badge {
@@ -20,13 +21,10 @@
     .badge-ok     { background: #c6f6d5; color: #22543d; }
     .badge-warn   { background: #fefcbf; color: #744210; }
     .badge-open   { background: #bee3f8; color: #2a4365; }
-    /* Orange badge för granskningsmoment som utgår från verifikationslistan */
-    .badge-sample { background: #fbd38d; color: #7b341e; }
     @media (prefers-color-scheme: dark) {
       .badge-ok     { background: #276749; color: #c6f6d5; }
       .badge-warn   { background: #7b4710; color: #fefcbf; }
       .badge-open   { background: #2b4c7e; color: #bee3f8; }
-      .badge-sample { background: #7b341e; color: #fbd38d; }
     }
     /* Liten sekundär text */
     .meta {
@@ -126,7 +124,7 @@
     </p>
     <!-- Diskret version- och datumindikator -->
     <p class="page-version">
-      📋 Revision 2025 &nbsp;·&nbsp; Status v3.8 &nbsp;·&nbsp; Senast uppdaterad: 2026-06-21
+      📋 Revision 2025 &nbsp;·&nbsp; Status v3.9 &nbsp;·&nbsp; Senast uppdaterad: 2026-12-17
     </p>
   </header>
 
@@ -181,12 +179,12 @@
         </p>
 
         <!-- Förklaringsruta om verifikationslistan – uppdatering -->
-        <div style="margin: 0.75rem 0 1rem; padding: 0.65rem 0.9rem; background: rgba(251,211,141,0.18); border-left: 3px solid #ed8936; border-radius: 4px; font-size: 0.87rem; line-height: 1.5;">
+        <div style="margin: 0.75rem 0 1rem; padding: 0.65rem 0.9rem; background: rgba(159,122,234,0.12); border-left: 3px solid #805ad5; border-radius: 4px; font-size: 0.87rem; line-height: 1.5;">
           <strong>Vad är <span class="badge badge-sample">Verifikationslista</span>?</strong>
           En verifikationslista är <em>inte</em> en pärm – det är en rapport som exporteras direkt ur
           Visma eEkonomi med alla bokförda händelser under 2025: verifikationsnummer, serie, datum,
           belopp, beskrivning och konto.
-          De orange märkta raderna i tabellen nedan kräver alla denna lista som startpunkt.<br>
+          De lila märkta raderna i tabellen nedan kräver alla denna lista som startpunkt.<br>
           <strong>Hur PQe exporterar från Visma:</strong>
           Rapporter → Grundbok → Period 2025-01-01–2025-12-31 → Exportera som Excel.
           <a href="CLAUDE.md#31-verifikationslistan-i-praktiken--digitalt-fysiskt-och-hur-man-beg%C3%A4r-det">
@@ -1409,6 +1407,6 @@
     &#x23F1; 1990&#x2013;2025
   </a>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261217" defer></script>
 </body>
 </html>
