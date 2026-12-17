@@ -310,3 +310,56 @@ a:hover {
     border-top-color: #e2e8f0;
   }
 }
+
+/* ===== 2026-12-17: hopfällbara anteckningar, direktlänkar och teknikruta ===== */
+
+/* Varje anteckning är ett <details>: rubrik och status syns, texten fälls ut vid klick */
+details.log-entry { margin: 0 0 0.9rem; }
+details.log-entry > summary {
+  cursor: pointer;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+details.log-entry > summary::before { content: "▸"; }
+details.log-entry[open] > summary::before { content: "▾"; }
+details.log-entry > summary h2 { font-size: 1rem; margin: 0; }
+details.log-entry > .card { margin-top: 0.4rem; }
+
+/* "#" efter rubriker syns vid hovring och tangentbordsfokus */
+.anchor-link { opacity: 0; text-decoration: none; }
+:is(h2, h3):hover > .anchor-link,
+.anchor-link:focus { opacity: 0.6; }
+
+/* Teknikknappen nere till höger, motsvarar GitHub-länken nere till vänster */
+.tech-btn {
+  position: fixed; bottom: 1rem; right: 1rem; z-index: 50;
+  font: 600 0.75rem "Segoe UI", system-ui, sans-serif;
+  color: var(--accent); background: var(--card);
+  border: 1px solid var(--border); border-radius: 6px;
+  padding: 0.3rem 0.65rem; cursor: pointer;
+}
+
+/* Teknikrutan: dold tills klassen .show läggs på */
+.modal-overlay {
+  display: none; position: fixed; inset: 0; z-index: 100;
+  background: rgba(0, 0, 0, 0.55); padding: 1.5rem;
+  align-items: center; justify-content: center;
+}
+.modal-overlay.show { display: flex; }
+.modal {
+  position: relative; max-width: 640px; max-height: 100%; overflow: auto;
+  background: var(--card); color: var(--fg);
+  border-radius: 12px; padding: 1.4rem 1.6rem;
+}
+.modal-close {
+  position: absolute; top: 0.5rem; right: 0.8rem;
+  background: none; border: 0; color: inherit; font-size: 1.4rem; cursor: pointer;
+}
+.tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
+.tech-card { border: 1px solid var(--border); border-radius: 8px; padding: 0.2rem 0.9rem; font-size: 0.88rem; }
