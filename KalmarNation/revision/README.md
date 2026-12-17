@@ -1,6 +1,6 @@
 # Kalmar Nation – revision (Lund)
 
-*Version 1.4, 2026-06-08*
+*Version 1.5, 2026-12-17*
 
 ## Live-sida (GitHub Pages)
 
@@ -40,6 +40,7 @@ Mer om det förhållningssättet:
 | [`revision2025.html`](revision2025.html) / [`revision2025_eng.html`](revision2025_eng.html) | Revision 2025: fullständig granskningsstatus, revisionsanteckningar (sv/en). Avslutad. |
 | [`revision2026.html`](revision2026.html) / [`revision2026_eng.html`](revision2026_eng.html) | Revision 2026: planeringsunderlag och löpande anteckningar (sv/en). Pågår. |
 | [`generellt.html`](generellt.html) / [`generellt_eng.html`](generellt_eng.html) | Lättläst guide om revision för icke-ekonomer (sv/en). |
+| [`PRD_revisionsprocess.md`](https://github.com/kentlundgren/foreningar/blob/main/KalmarNation/revision/PRD_revisionsprocess.md) / [`PRD_revisionsprocess_eng.md`](https://github.com/kentlundgren/foreningar/blob/main/KalmarNation/revision/PRD_revisionsprocess_eng.md) | PRD för den återkommande revisionsprocessen (sv/en). Utkast. |
 | [`CLAUDE.md`](CLAUDE.md) | Revisionsinstruktion v4.10 – AI:ns "manual" för hur granskningen ska bedrivas. |
 | [`RULES-OVERVIEW.md`](RULES-OVERVIEW.md) | Alla regler (globala + lokala) för projektet i samlad vy. |
 | [`Revisionsinstruktion_eng.html`](Revisionsinstruktion_eng.html) | Audit instructions in English: what a lay auditor reviews, required documents and why each item matters. Print-friendly – save as PDF via Ctrl+P. |
@@ -50,7 +51,3 @@ Mer om det förhållningssättet:
 Repot: [foreningar](https://github.com/kentlundgren/foreningar) → sökväg `KalmarNation/revision/`
 
 Commit och push är alltid användarens ansvar – se `RULES-OVERVIEW.md`.
-
----
-
-*README v1.4, 2026-06-08*
