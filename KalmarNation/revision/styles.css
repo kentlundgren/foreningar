@@ -378,3 +378,17 @@ details.log-entry > .card { margin-top: 0.4rem; }
 @media (prefers-color-scheme: dark) {
   .badge-sample { background: #44337a; color: #e9d8fd; }
 }
+
+/* Diskret förklaring på ett kontonummer: prickad understrykning, texten visas vid hovring,
+   fokus och tryck. Rutan placeras mot stycket, så att den ryms även på mobil. */
+p:has(> .tip) { position: relative; }
+.tip { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; }
+.tip-text {
+  display: none; position: absolute; left: 0; top: 100%; z-index: 60;
+  max-width: min(28rem, 100%); padding: 0.55rem 0.8rem;
+  background: var(--bg); color: var(--fg);
+  border: 1px solid currentColor; border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+  font-size: 0.82rem; line-height: 1.5;
+}
+.tip:hover .tip-text, .tip:focus .tip-text { display: block; }
