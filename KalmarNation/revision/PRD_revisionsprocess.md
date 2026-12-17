@@ -1,6 +1,6 @@
 # PRD: återanvändbar process för lekmannarevisionen av Kalmar Nation
 
-*Version 0.6, 2026-12-17. Utkast. [In English](PRD_revisionsprocess_eng.md).*
+*Version 0.7, 2026-12-17. Utkast. [In English](PRD_revisionsprocess_eng.md).*
 
 ## 1. Bakgrund
 
@@ -23,7 +23,7 @@ En process för revisionen som går att använda år efter år. Det som bara gä
 5. **Uppstartsmöte.** Revisorn och PQe ses i januari, före bokslutet.
 6. **Mjuk ton på sidorna.** Vår planering och interna instruktioner länkas inte och nämns inte. Den som vill förstå processen hänvisas till guiden.
 7. **Vaghet om personer.** Roller används. Behövs initialer förklaras de inte.
-8. **Färger.** Orange betyder varning och används först när något är oklart eller fel. Verifikationslistan är lila.
+8. **Färger.** Orange betyder varning och används först när något är oklart. Ordet "fel" undviks. Verifikationslistan är lila.
 
 **Ur [stadgarna](Kalmar+Nations+stadgar+HT25-1.pdf)**
 

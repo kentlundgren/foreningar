@@ -1,6 +1,6 @@
 # PRD: a reusable process for the lay audit of Kalmar Nation
 
-*Version 0.6, 17 December 2026. Draft. [På svenska](PRD_revisionsprocess.md).*
+*Version 0.7, 17 December 2026. Draft. [På svenska](PRD_revisionsprocess.md).*
 
 ## 1. Background
 
@@ -23,7 +23,7 @@ An audit process that can be used year after year. Whatever applies to one parti
 5. **Kick-off meeting.** The auditor and the PQe meet in January, before the annual accounts are prepared.
 6. **A soft tone on the pages.** Our planning and internal instructions are not linked or mentioned. Readers who want to understand the process are referred to the guide.
 7. **Vagueness about people.** Roles are used. If initials are needed, they are not explained.
-8. **Colours.** Orange means warning and is used only once something is unclear or wrong. The list of vouchers is purple.
+8. **Colours.** Orange means warning and is used only once something is unclear. The word "wrong" is avoided. The list of vouchers is purple.
 
 **From the [statutes](Kalmar+Nations+stadgar+HT25-1.pdf)** (in Swedish)
 
